@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가계부</title>
+    <link rel="stylesheet" href="account.css">
+    <script src="account.js" defer></script>
+</head>
+<body>
+        <div class="paper">
+        <!-- 제목 섹션 -->
+        <div class="header">
+            <h1>한동이의 가계부</h1>
+        </div>
+
+        <!-- 입력 섹션 (사용자가 값을 넣는 곳) -->
+        <div class="input-form">
+            <input type="date" id="dateInput">
+            <input type="text" id="descInput" placeholder="내용 (예: 커피)">
+            <input type="number" id="incomeInput" placeholder="입금액">
+            <input type="number" id="expenseInput" placeholder="지출액">
+            <!-- onclick 함수 이름을 addTransaction으로 변경 -->
+            <button class="btn-add" onclick="addTransaction()">추가 +</button>
+        </div>
+
+        <!-- 결과 표 섹션 -->
+        <table>
+            <thead>
+                <tr>
+                    <th width="15%">날짜</th>
+                    <th width="30%">내용</th>
+                    <th width="18%">입금액</th>
+                    <th width="18%">지출액</th>
+                    <th width="19%">잔고</th>
+                </tr>
+            </thead>
+            <tbody id="accountTableBody">
+                <!-- 자바스크립트로 여기에 내용이 추가됩니다 -->
+                <!-- 예시로 비어있는 줄을 미리 몇 개 만들어 둡니다 (이미지처럼 보이게) -->
+                <tr class="empty-row"><td colspan="5"></td></tr>
+                <tr class="empty-row"><td colspan="5"></td></tr>
+                <tr class="empty-row"><td colspan="5"></td></tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

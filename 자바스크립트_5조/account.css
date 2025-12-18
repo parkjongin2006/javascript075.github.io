@@ -1,0 +1,121 @@
+body {
+            font-family: 'Jua', sans-serif; /* 폰트 적용 */
+            background-color: #f0f0f0; /* 배경색: 연한 회색 */
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* [2] 가계부 종이 (흰색 박스) 스타일 */
+        .paper {
+            width: 100%;
+            max-width: 800px; /* 최대 너비 */
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* 그림자 효과 */
+            position: relative;
+        }
+
+        /* [3] 제목 부분 스타일 */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .header h1 {
+            color: #2b4bf2; /* 파란색 글씨 */
+            font-size: 48px;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        /* 장식 요소 (십자가, 동그라미 등) - 이미지 느낌 내기 */
+        .deco {
+            position: absolute;
+            font-size: 24px;
+            color: #2b4bf2;
+        }
+
+        /* [4] 입력 폼 스타일 (데이터 입력하는 곳) */
+        .input-form {
+            background-color: #eef1ff;
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap; /* 화면이 좁으면 줄바꿈 */
+        }
+
+        .input-form input {
+            padding: 10px;
+            border: 2px solid #cbd2fc;
+            border-radius: 5px;
+            font-family: 'Jua', sans-serif;
+            flex: 1; /* 남은 공간 채우기 */
+        }
+
+        .btn-add {
+            background-color: #2b4bf2;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: 'Jua', sans-serif;
+            font-size: 16px;
+        }
+
+        .btn-add:hover {
+            background-color: #1a35c6; /* 마우스 올렸을 때 진해짐 */
+        }
+
+        /* [5] 표(Table) 스타일 - 이미지와 비슷하게 만들기 */
+        table {
+            width: 100%;
+            border-collapse: collapse; /* 테두리 겹치기 */
+            margin-top: 10px;
+        }
+
+        /* 표의 머리글 (날짜, 내용, 입금액...) */
+        thead th {
+            background-color: #2b4bf2; /* 파란 배경 */
+            color: white;
+            padding: 12px;
+            font-size: 20px;
+            border: 1px solid #2b4bf2;
+        }
+        
+        /* 첫번째와 마지막 칸 둥글게 처리 */
+        thead th:first-child { border-top-left-radius: 15px; border-bottom-left-radius: 15px; }
+        thead th:last-child { border-top-right-radius: 15px; border-bottom-right-radius: 15px; }
+
+        /* 표의 내용 줄 */
+        tbody td {
+            border: 1px solid #2b4bf2; /* 파란색 선 */
+            padding: 12px;
+            font-size: 18px;
+            color: #333;
+            text-align: center; /* 가운데 정렬 */
+            background-color: white;
+        }
+
+        /* 내용 칸은 왼쪽 정렬 */
+        tbody td:nth-child(2) {
+            text-align: left;
+        }
+
+        /* 금액 칸들은 오른쪽 정렬 */
+        tbody td:nth-child(3), 
+        tbody td:nth-child(4), 
+        tbody td:nth-child(5) {
+            text-align: right;
+            padding-right: 20px;
+        }
+
+        /* 빈 줄(예시용) 스타일 */
+        .empty-row td {
+            height: 40px;
+        }

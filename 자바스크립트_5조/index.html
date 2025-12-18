@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planner</title>
+    <link rel="stylesheet" href="D.css">
+    <script src="S.js" defer></script>
+</head>
+<body>
+    <div class="app">
+        <section class="calendar-container">
+            <div class="calendar-header">
+                <h2 id="month-title">2025년 12월</h2>
+                <div class="month-nav">
+                    <button class="month-btn" id="prev-month">&lt;</button>
+                    <button class="month-btn" id="next-month">&gt;</button>
+                </div>
+            </div>
+
+            <div class="weekdays">
+                <div>일</div>
+                <div>월</div>
+                <div>화</div>
+                <div>수</div>
+                <div>목</div>
+                <div>금</div>
+                <div>토</div>
+            </div>
+
+            <div class="days" id="calendar-days">
+                </div>
+        </section>
+
+        <section class="detail-container">
+            <div class="detail-header">
+                <h3 id="selected-date-title">날짜를 선택하세요</h3>
+                <p>왼쪽 달력에서 날짜를 클릭하면 할 일과 기분을 기록할 수 있어요.</p>
+            </div>
+
+            <div class="rate-box">
+                <span>오늘의 할 일 달성률</span>
+                <span class="rate-value" id="rate-value">0%</span>
+            </div>
+
+            <div class="todo-section">
+                <h4>To-do List</h4>
+                <div class="todo-input">
+                    <input type="text" id="todo-input" placeholder="할 일을 입력하고 Enter" />
+                    <button id="add-todo-btn">추가</button>
+                </div>
+                <ul class="todo-list" id="todo-list"></ul>
+            </div>
+
+            <div class="mood-section">
+                <h4>오늘의 기분</h4>
+                <div class="mood-buttons">
+                    <button class="mood-btn" data-mood="😀">😀</button>
+                    <button class="mood-btn" data-mood="🙂">🙂</button>
+                    <button class="mood-btn" data-mood="😐">😐</button>
+                    <button class="mood-btn" data-mood="🙁">🙁</button>
+                    <button class="mood-btn" data-mood="😭">😭</button>
+                </div>
+                <p class="mood-selected-text" id="mood-selected-text">아직 선택된 기분이 없습니다.</p>
+            </div>
+        </section>
+    </div>
+    <div class="link-footer">
+        <a href="account.html">
+            <!-- 아래 src="..." 부분에 원하는 이미지 파일 경로를 넣으세요. -->
+            <!-- 예시로 지갑 아이콘을 사용했습니다. -->
+            <img src="accountim.PNG" alt="가계부로 이동" title="가계부로 이동">
+        </a>
+    </div>
+</body>
+</html>
+</body>
+</html>
